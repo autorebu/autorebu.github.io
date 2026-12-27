@@ -232,7 +232,7 @@ let Html = "";
 if (D.Fotos.length) Html += Crear_Foto(0, "Portada");
 Html += `
 <header class="Cabecera"><div class="Contenedor">
-  <p style="font-weight:700;letter-spacing:.14em;font-style:italic"><a href="../" style="color:#fff;text-decoration:none">AUTO<span style="color:#D71920">REBU</span></a> <span style="color:#B9B9BE;font-weight:500;letter-spacing:0">· Coches de ocasión en Cartagena</span></p>
+  <p style="font-weight:700;letter-spacing:.02em;font-style:italic"><a href="../" style="color:#fff;text-decoration:none">Auto<span style="color:#D71920">REBU</span></a> <span style="color:#B9B9BE;font-weight:500;letter-spacing:0">· Coches de ocasión en Cartagena</span></p>
   <h1>${D.Marca} ${D.Modelo}</h1>
   <p class="Version">${D.Version}</p>
   ${D.Precio_Anterior ? `<div class="Rebaja"><span class="Etiqueta_Rebaja">REBAJADO ${Formato_Numero(D.Precio_Anterior - D.Precio)} €</span><s class="Precio_Antes">${Formato_Numero(D.Precio_Anterior)} €</s></div>` : ""}
@@ -274,7 +274,7 @@ Html += `<section><h2>Dónde verlo</h2><p>${D.Localizacion}</p>
   <iframe class="Mapa" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
    src="https://www.google.com/maps?q=${Mapa_Consulta}&output=embed"></iframe></section>
 </main>
-<footer class="Pie"><div class="Contenedor"><b style="font-style:italic;color:#111114">Auto<span style="color:#D71920">REBU</span></b> · Cartagena<br>Para verlo o probarlo, llama o escribe por WhatsApp al ${D.Telefono} · <a href="mailto:autorebu@outlook.es" style="color:#D71920">autorebu@outlook.es</a></div></footer>
+<footer class="Pie" style="background:#111114;color:#C9C9CE"><div class="Contenedor"><b style="font-style:italic;color:#fff">Auto<span style="color:#D71920">REBU</span></b> · Cartagena<br>Para verlo o probarlo, llama o escribe por WhatsApp al ${D.Telefono} · <a href="mailto:autorebu@outlook.es" style="color:#D71920">autorebu@outlook.es</a></div></footer>
 <nav class="Barra" aria-label="Contacto">
   <a class="Llamar" href="${Telefono_Enlace}">Llamar</a>
   <a class="Whatsapp" href="${Whatsapp_Enlace}" target="_blank" rel="noopener">WhatsApp</a>
