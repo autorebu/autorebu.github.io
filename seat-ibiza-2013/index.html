@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SEAT Ibiza 1.2 2013 · 5.700 € · AutoREBU Cartagena</title>
+<meta name="description" content="SEAT Ibiza 1.2 Reference Tech 2013, gasolina 70 CV, 178.097 km, ITV hasta 07/2027. 5.700 € en Cartagena. AutoREBU, llamadas y WhatsApp 625 057 210.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--Fondo:#F4F4F5;--Tinta:#111114;--Verde:#C8102E;--Ambar:#E30613;--Gris:#5B5B60;--Linea:#DDDDE0;--Blanco:#FFFFFF}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'Barlow',system-ui,sans-serif;color:var(--Tinta);background:var(--Fondo);padding-bottom:84px}
+h1,h2,.Precio{font-family:'Barlow Condensed','Arial Narrow',sans-serif}
+a:focus-visible,button:focus-visible{outline:3px solid var(--Ambar);outline-offset:2px}
+.Contenedor{max-width:880px;margin:0 auto;padding:0 18px}
+.Foto{background:#C9D2CE;position:relative;overflow:hidden}
+.Foto img{width:100%;height:100%;object-fit:cover;display:block}
+.Foto.Sin_Foto::after{content:"Foto pendiente";position:absolute;inset:0;display:grid;place-items:center;color:var(--Gris);font-weight:500}
+.Portada{aspect-ratio:4/3;max-height:70vh;width:100%;cursor:pointer;border:0;padding:0;display:block}
+.Cabecera{background:var(--Tinta);color:var(--Blanco);padding:22px 0 26px}
+.Cabecera h1{font-size:clamp(40px,11vw,68px);line-height:.95;font-weight:700}
+.Cabecera .Version{color:#B7C7C1;margin-top:6px;font-size:18px}
+.Precio{display:inline-block;margin-top:18px;background:var(--Ambar);color:#fff;font-weight:700;font-size:clamp(38px,10vw,56px);line-height:1;padding:10px 26px 10px 16px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%)}
+.Rebaja{display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.Etiqueta_Rebaja{background:#D93025;color:#fff;font-weight:600;font-size:15px;letter-spacing:.04em;padding:4px 10px;border-radius:4px}
+.Precio_Antes{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:30px;color:#B7C7C1;text-decoration-thickness:3px}
+.Rebaja + .Precio{margin-top:8px}
+.Seguro{background:var(--Blanco);border:1px solid var(--Linea);border-top:5px solid var(--Ambar);padding:16px}
+.Seguro_Sub{color:var(--Gris);margin-bottom:14px}
+.Cifras{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:16px}
+.Cifras div{background:var(--Fondo);padding:10px 12px;border-radius:6px}
+.Cifras small{display:block;color:var(--Gris);font-size:14px}
+.Cifras b{font-size:19px;font-weight:600}
+.Piezas{margin-top:14px;border-top:1px solid var(--Linea);padding-top:6px}
+.Piezas summary{cursor:pointer;font-weight:600;color:var(--Verde);min-height:44px;display:flex;align-items:center}
+.Piezas p{margin:8px 0;font-size:15px}
+@media(min-width:700px){.Cifras{grid-template-columns:repeat(3,1fr)}}
+.Resumen{display:grid;grid-template-columns:repeat(2,1fr);background:var(--Blanco);border-bottom:1px solid var(--Linea)}
+.Resumen div{padding:14px 18px;border-right:1px solid var(--Linea);border-bottom:1px solid var(--Linea)}
+.Resumen div:nth-child(2n){border-right:0}
+.Resumen small{display:block;color:var(--Gris);font-size:14px}
+.Resumen b{font-size:20px;font-weight:600}
+section{padding:34px 0 6px}
+h2{font-size:32px;font-weight:700;margin-bottom:14px;color:var(--Verde)}
+.Galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.Galeria .Foto{aspect-ratio:4/3;border:0;padding:0;cursor:pointer}
+.Galeria .Foto:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.Video{aspect-ratio:16/9;width:100%;border:0;border-radius:6px;background:#000}
+.Ficha{display:grid;grid-template-columns:1fr;background:var(--Blanco);border:1px solid var(--Linea)}
+.Ficha div{display:flex;justify-content:space-between;gap:16px;padding:11px 16px;border-bottom:1px solid var(--Linea)}
+.Ficha div:last-child{border-bottom:0}
+.Ficha span{color:var(--Gris)}
+.Ficha b{font-weight:600;text-align:right}
+ul.Lista{list-style:none;padding:0;display:grid;gap:8px}
+ul.Lista li{padding-left:28px;position:relative}
+ul.Lista li::before{content:"";position:absolute;left:3px;top:.45em;width:12px;height:7px;border-left:3px solid var(--Verde);border-bottom:3px solid var(--Verde);transform:rotate(-45deg)}
+.Texto{white-space:pre-line;max-width:68ch}
+.Mapa{width:100%;height:280px;border:0;border-radius:6px;margin-top:12px;background:#C9D2CE}
+.Barra{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(16,35,31,.96);z-index:5}
+.Barra a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:8px;font-weight:600;font-size:18px;text-decoration:none}
+.Llamar{background:var(--Ambar);color:#fff}
+.Whatsapp{background:#25D366;color:#0B2B16}
+.Pie{padding:30px 0 20px;color:var(--Gris);font-size:15px}
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+.Visor_Caja{height:100%;display:grid;grid-template-rows:1fr auto;place-items:center;padding:12px}
+.Visor_Caja img{max-width:100%;max-height:82vh;object-fit:contain}
+.Visor_Pie{color:#fff;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));font-size:15px}
+.Visor_Boton{position:absolute;background:rgba(255,255,255,.16);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:26px;cursor:pointer}
+#Visor_Cerrar{top:14px;right:14px}#Visor_Ant{left:10px;top:45%}#Visor_Sig{right:10px;top:45%}
+@media(min-width:700px){.Resumen{grid-template-columns:repeat(4,1fr)}.Resumen div{border-bottom:0}.Resumen div:nth-child(2n){border-right:1px solid var(--Linea)}.Resumen div:last-child{border-right:0}.Galeria{grid-template-columns:repeat(3,1fr)}.Galeria .Foto:first-child{grid-column:1/-1;aspect-ratio:16/8}.Ficha{grid-template-columns:1fr 1fr}.Ficha div{border-right:1px solid var(--Linea)}.Portada{aspect-ratio:16/8}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="Raiz"></div>
+
+<dialog id="Visor" aria-label="Galería de fotos">
+  <div class="Visor_Caja">
+    <img id="Visor_Img" alt="">
+    <div class="Visor_Pie" id="Visor_Pie"></div>
+  </div>
+  <button class="Visor_Boton" id="Visor_Cerrar" aria-label="Cerrar">×</button>
+  <button class="Visor_Boton" id="Visor_Ant" aria-label="Foto anterior">‹</button>
+  <button class="Visor_Boton" id="Visor_Sig" aria-label="Foto siguiente">›</button>
+</dialog>
+
+<script>
+/* =====================================================================
+   DATOS DEL VEHÍCULO: es lo ÚNICO que hay que editar para cada anuncio.
+   Fotos: guárdalas en la carpeta "fotos" y escribe su nombre aquí.
+   Deja una lista vacía [] o un texto "" para ocultar esa sección.
+   ===================================================================== */
+const Datos_Vehiculo = {
+  Marca: "SEAT",
+  Modelo: "Ibiza",
+  Version: "1.2 Reference Tech, 3 puertas",
+  Precio: 5700,
+  Precio_Anterior: 6200,
+  Anio: 2013,
+  Km: 178097,
+  Combustible: "Gasolina",
+  Potencia: "70 CV (51 kW)",
+  Cambio: "Manual, 5 velocidades",
+  Transmision: "",
+  Estado: "Sin daños previos ni accidentes. Pintura blanca original y tapicería de tela original.",
+  Telefono: "625057210",
+  Whatsapp: "34625057210",
+  Localizacion: "Cartagena, Murcia",
+  Video_YouTube_ID: "",
+
+  Fotos: [
+    { Archivo: "https://amace-autos.github.io/seat-ibiza-2013/fotos/01.jpg", Texto: "Frontal" },
+    { Archivo: "https://amace-autos.github.io/seat-ibiza-2013/fotos/02.jpg", Texto: "Lateral izquierdo" },
+    { Archivo: "https://amace-autos.github.io/seat-ibiza-2013/fotos/03.jpg", Texto: "Trasera" },
+    { Archivo: "https://amace-autos.github.io/seat-ibiza-2013/fotos/04.jpg", Texto: "Lateral derecho" }
+  ],
+
+  Ficha_Extra: [
+    ["Primera matriculación", "12/2013"],
+    ["Cilindrada", "1.198 cc"],
+    ["Carrocería", "Berlina, 3 puertas"],
+    ["Plazas", "5"],
+    ["Color", "Blanco (original)"],
+    ["Tapicería", "Tejido (original)"],
+    ["Emisiones", "Euro 5, 125 g/km CO₂"],
+    ["Llaves", "2"],
+    ["Matriculación", "España"]
+  ],
+
+  Equipamiento: [
+    "Aire acondicionado",
+    "Dirección asistida electromecánica (Servotronic)",
+    "ABS y control de estabilidad (ESP)",
+    "Airbags de conductor y acompañante (el del acompañante es desconectable)",
+    "Airbags laterales y de cabeza",
+    "Asistente de arranque en pendiente",
+    "Inmovilizador electrónico antirrobo",
+    "Anclajes Isofix para sillita infantil",
+    "Control de presión de neumáticos",
+    "Kit de reparación de neumáticos",
+    "Cierre centralizado con mando a distancia",
+    "Elevalunas eléctricos delanteros",
+    "Volante regulable con mandos de audio",
+    "Radio CD compatible con MP3 y 6 altavoces",
+    "Faros antiniebla con luz de giro (cornering)",
+    "Asientos delanteros regulables en altura",
+    "Reposacabezas delanteros regulables y traseros de 3 posiciones",
+    "Llantas de aleación de 15 pulgadas",
+    "Parachoques pintados",
+    "Freno de disco trasero",
+    "Cubierta de maletero",
+    "Paquete fumador"
+  ],
+
+  Mantenimiento: [],
+
+  Itv_Documentacion: [
+    "ITV en vigor hasta 07/2027",
+    "Dos llaves",
+    "Matriculado y con última matriculación en España"
+  ],
+
+  Seguro_Averias: {
+    Titulo: "Seguro de averías opcional",
+    Subtitulo: "Garantía mecánica Global Exclusive 2. Contratación opcional; pregunta por el precio al contactar.",
+    Cifras: [
+      ["Garantía", "1 año"],
+      ["Antigüedad del vehículo", "Sin límite de años"],
+      ["Kilometraje", "Sin límite de km"],
+      ["Potencia", "Hasta 350 CV"],
+      ["Límite por avería", "2.500 €"],
+      ["Límite del contrato", "6.000 €"]
+    ],
+    Notas: [
+      "Riesgos nominados: solo cubre las piezas de la lista de abajo.",
+      "Incluye una carencia de 1.000 km.",
+      "Contratación y condiciones según el contrato de la aseguradora."
+    ],
+    Piezas: [
+      ["Motor", "árbol de levas, bielas, bloque, bomba de aceite, bulones, camisas de pistón, cigüeñal, cilindros, culata, junta de culata, pistones, segmentos, válvulas de admisión y escape."],
+      ["Caja de cambios (automática o manual)", "árboles, convertidor de par, distribuidor del cambio (automático), ejes, engranajes y piñones, horquillas, primario y tren fijo, sincronizadores, bloque de válvulas."],
+      ["Diferencial", "corona, piñón de ataque, planetario, satélites."],
+      ["Sistema de dirección", "bomba de aceite, caja de dirección, cremallera."],
+      ["Embrague", "bomba, bombines, eje, horquilla, plato de presión, rodamiento."],
+      ["Frenos", "ABS (exclusivamente la centralita), bomba de freno, bomba de vacío, bombines, cilindro maestro, servofreno."],
+      ["Aire acondicionado", "compresor, condensador, evaporador, módulo de mando electrónico."],
+      ["Circuito de refrigeración", "bomba de agua, motoventilador y centrífugo (viscoso), electroventilador, ventilador centrífugo, radiador, radiador enfriador de aceite, termostato."],
+      ["Circuito de alimentación", "aforador de combustible, bomba de combustible, bomba inyectora, intercooler, regulador de presión de carburante, inyectores (solo se garantiza la reparación; queda excluida la limpieza o la sustitución), turbocompresor, caja de mariposas del sistema de alimentación (excluidas las mariposas del colector, la caja de mariposas del colector y el actuador de mariposas)."],
+      ["Sistema eléctrico", "bobina de encendido, bote de intermitencias, centralita de cierre centralizado, dosificador/calculador de inyección, alternador, módulo de encendido, motor de arranque, motor de calefacción, motor de elevalunas, motor lavaparabrisas, motor limpiaparabrisas de luneta, motor de ventilación, motores del cierre centralizado."],
+      ["Suspensión", "barra estabilizadora, barras de torsión, rótulas."]
+    ]
+  },
+
+  Descripcion: "SEAT Ibiza 1.2 Reference Tech de 3 puertas, con motor de gasolina de 70 CV y cambio manual de 5 velocidades.\n\nPrimera matriculación en diciembre de 2013 y 178.097 km. Color blanco y tapicería de tela, ambos originales. Sin daños previos ni accidentes. Dos llaves.\n\nITV en vigor hasta julio de 2027. Se puede ver y probar en Cartagena; llama o escribe por WhatsApp para concertar cita."
+};
+/* ===================== FIN DE LOS DATOS ===================== */
+
+const D = Datos_Vehiculo;
+const Formato_Numero = (Valor) => String(Valor).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+const Lista_Visible = D.Fotos;
+
+function Crear_Lista(Lista) {
+  return `<ul class="Lista">${Lista.map(Texto => `<li>${Texto}</li>`).join("")}</ul>`;
+}
+function Crear_Foto(Indice, Clase) {
+  const Foto = Lista_Visible[Indice];
+  return `<button class="Foto ${Clase}" data-i="${Indice}" aria-label="Ampliar foto: ${Foto.Texto || Indice + 1}">
+    <img src="${Foto.Archivo}" alt="${Foto.Texto || ""}" loading="${Indice === 0 ? "eager" : "lazy"}"
+     onerror="this.parentNode.classList.add('Sin_Foto');this.remove()"></button>`;
+}
+
+const Ficha_Datos = [
+  ["Año de matriculación", D.Anio],
+  ["Kilometraje", Formato_Numero(D.Km) + " km"],
+  ["Combustible", D.Combustible],
+  ["Potencia", D.Potencia],
+  ["Cambio", D.Cambio],
+  ["Transmisión", D.Transmision],
+  ...D.Ficha_Extra
+].filter(Fila => Fila[1]);
+
+const Telefono_Enlace = "tel:+34" + D.Telefono;
+const Mensaje = `Hola, me interesa el ${D.Marca} ${D.Modelo} (${D.Anio}) que vi en venta.`;
+const Whatsapp_Enlace = `https://wa.me/${D.Whatsapp}?text=${encodeURIComponent(Mensaje)}`;
+const Mapa_Consulta = encodeURIComponent(D.Localizacion);
+
+let Html = "";
+if (D.Fotos.length) Html += Crear_Foto(0, "Portada");
+Html += `
+<header class="Cabecera"><div class="Contenedor">
+  <p style="font-weight:700;letter-spacing:.14em"><a href="../" style="color:#fff;text-decoration:none">AUTO<span style="color:#FF2A35">REBU</span></a> <span style="color:#B9B9BE;font-weight:500;letter-spacing:0">· Coches de ocasión en Cartagena</span></p>
+  <h1>${D.Marca} ${D.Modelo}</h1>
+  <p class="Version">${D.Version}</p>
+  ${D.Precio_Anterior ? `<div class="Rebaja"><span class="Etiqueta_Rebaja">REBAJADO ${Formato_Numero(D.Precio_Anterior - D.Precio)} €</span><s class="Precio_Antes">${Formato_Numero(D.Precio_Anterior)} €</s></div>` : ""}
+  <div class="Precio">${Formato_Numero(D.Precio)} €</div>
+</div></header>
+<div class="Resumen">
+  <div><small>Año</small><b>${D.Anio}</b></div>
+  <div><small>Kilómetros</small><b>${Formato_Numero(D.Km)}</b></div>
+  <div><small>Combustible</small><b>${D.Combustible}</b></div>
+  <div><small>Potencia</small><b>${D.Potencia}</b></div>
+</div>
+<main class="Contenedor">`;
+
+if (D.Fotos.length > 1) {
+  Html += `<section><h2>Galería</h2><div class="Galeria">`;
+  D.Fotos.slice(1).forEach((Foto, Posicion) => { Html += Crear_Foto(Posicion + 1, ""); });
+  Html += `</div></section>`;
+}
+if (D.Video_YouTube_ID) {
+  Html += `<section><h2>Vídeo</h2><iframe class="Video" src="https://www.youtube-nocookie.com/embed/${D.Video_YouTube_ID}"
+   title="Vídeo del vehículo" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></section>`;
+}
+Html += `<section><h2>Ficha técnica</h2><div class="Ficha">${Ficha_Datos.map(Fila => `<div><span>${Fila[0]}</span><b>${Fila[1]}</b></div>`).join("")}</div></section>`;
+if (D.Equipamiento.length) Html += `<section><h2>Equipamiento y extras</h2>${Crear_Lista(D.Equipamiento)}</section>`;
+if (D.Estado) Html += `<section><h2>Estado general</h2><p class="Texto">${D.Estado}</p></section>`;
+if (D.Mantenimiento.length) Html += `<section><h2>Historial de mantenimiento</h2>${Crear_Lista(D.Mantenimiento)}</section>`;
+if (D.Itv_Documentacion.length) Html += `<section><h2>ITV y documentación</h2>${Crear_Lista(D.Itv_Documentacion)}</section>`;
+if (D.Descripcion) Html += `<section><h2>Descripción</h2><p class="Texto">${D.Descripcion}</p></section>`;
+const Datos_Seguro = D.Seguro_Averias;
+if (Datos_Seguro) {
+  Html += `<section><h2>${Datos_Seguro.Titulo}</h2><div class="Seguro">
+    <p class="Seguro_Sub">${Datos_Seguro.Subtitulo}</p>
+    <div class="Cifras">${Datos_Seguro.Cifras.map(Cifra => `<div><small>${Cifra[0]}</small><b>${Cifra[1]}</b></div>`).join("")}</div>
+    ${Crear_Lista(Datos_Seguro.Notas)}
+    <details class="Piezas"><summary>Ver piezas incluidas</summary>${Datos_Seguro.Piezas.map(Pieza => `<p><b>${Pieza[0]}:</b> ${Pieza[1]}</p>`).join("")}</details>
+  </div></section>`;
+}
+Html += `<section><h2>Dónde verlo</h2><p>${D.Localizacion}</p>
+  <iframe class="Mapa" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+   src="https://www.google.com/maps?q=${Mapa_Consulta}&output=embed"></iframe></section>
+</main>
+<footer class="Pie"><div class="Contenedor">Para verlo o probarlo, llama o escribe por WhatsApp al ${D.Telefono}.</div></footer>
+<nav class="Barra" aria-label="Contacto">
+  <a class="Llamar" href="${Telefono_Enlace}">Llamar</a>
+  <a class="Whatsapp" href="${Whatsapp_Enlace}" target="_blank" rel="noopener">WhatsApp</a>
+</nav>`;
+
+document.getElementById("Raiz").innerHTML = Html;
+document.title = `${D.Marca} ${D.Modelo} (${D.Anio}) en venta, ${Formato_Numero(D.Precio)} €`;
+
+/* Visor de fotos a pantalla completa */
+const Visor = document.getElementById("Visor");
+const Visor_Img = document.getElementById("Visor_Img");
+const Visor_Pie = document.getElementById("Visor_Pie");
+let Indice_Actual = 0;
+
+function Mostrar_Foto() {
+  const Foto = D.Fotos[Indice_Actual];
+  Visor_Img.src = Foto.Archivo;
+  Visor_Img.alt = Foto.Texto || "";
+  Visor_Pie.textContent = `${Foto.Texto || ""}  (${Indice_Actual + 1} de ${D.Fotos.length})`;
+}
+function Mover_Foto(Salto) {
+  Indice_Actual = (Indice_Actual + Salto + D.Fotos.length) % D.Fotos.length;
+  Mostrar_Foto();
+}
+document.querySelectorAll(".Foto").forEach(Boton => Boton.addEventListener("click", () => {
+  Indice_Actual = Number(Boton.dataset.i);
+  Mostrar_Foto();
+  Visor.showModal();
+}));
+document.getElementById("Visor_Cerrar").onclick = () => Visor.close();
+document.getElementById("Visor_Ant").onclick = () => Mover_Foto(-1);
+document.getElementById("Visor_Sig").onclick = () => Mover_Foto(1);
+Visor.addEventListener("keydown", Evento => {
+  if (Evento.key === "ArrowLeft") Mover_Foto(-1);
+  if (Evento.key === "ArrowRight") Mover_Foto(1);
+});
+let Inicio_X = 0;
+Visor.addEventListener("touchstart", Evento => { Inicio_X = Evento.touches[0].clientX; }, { passive: true });
+Visor.addEventListener("touchend", Evento => {
+  const Diferencia = Evento.changedTouches[0].clientX - Inicio_X;
+  if (Math.abs(Diferencia) > 50) Mover_Foto(Diferencia > 0 ? -1 : 1);
+});
+</script>
+</body>
+</html>
