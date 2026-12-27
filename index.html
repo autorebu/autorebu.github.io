@@ -9,26 +9,26 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--Fondo:#F4F4F5;--Tinta:#111114;--Verde:#128C4B;--Ambar:#D71920;--Gris:#5B5B60;--Linea:#DDDDE0;--Blanco:#FFFFFF;--Rojo:#D93025}
+:root{--Fondo:#111114;--Tinta:#FFFFFF;--Verde:#128C4B;--Ambar:#D71920;--Gris:#B9B9BE;--Linea:#2C2C31;--Blanco:#1D1D21;--Rojo:#D71920}
 *{box-sizing:border-box;margin:0}
 body{font:400 17px/1.55 'Barlow',system-ui,sans-serif;color:var(--Tinta);background:var(--Fondo)}
 a{color:inherit}
 .Contenedor{max-width:1040px;margin:0 auto;padding:0 18px}
-.Cabecera{background:var(--Tinta);color:var(--Blanco);padding:34px 0 30px}
+.Cabecera{background:radial-gradient(120% 160% at 85% 0%,#5A0A0E 0%,#111114 55%);color:#fff;padding:34px 0 30px;border-bottom:3px solid var(--Ambar)}
 .Marca{font-style:italic;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:clamp(52px,12vw,84px);line-height:.95;font-weight:700;letter-spacing:.01em}
 .Marca span{color:var(--Ambar)}
-.Lema{color:#B7C7C1;font-size:19px;margin-top:8px}
+.Lema{color:#C9C9CE;font-size:19px;margin-top:8px}
 .Contacto{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .Contacto a{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none}
 .Tel{background:var(--Ambar);color:#fff}
 .Wa{background:var(--Verde);color:var(--Blanco)}
-.Correo{border:1px solid #45454B;color:var(--Blanco)}
+.Correo{border:1px solid #45454B;color:#fff}
 main{padding:28px 0 40px}
 h2{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:36px;line-height:1;margin-bottom:18px}
 .Rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
-.Tarjeta{background:var(--Blanco);border:1px solid var(--Linea);border-radius:14px;overflow:hidden;text-decoration:none;display:block;box-shadow:0 2px 10px rgba(16,35,31,.06)}
+.Tarjeta{background:var(--Blanco);border:1px solid var(--Linea);border-radius:14px;overflow:hidden;text-decoration:none;display:block;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .Tarjeta:focus-visible,.Contacto a:focus-visible{outline:3px solid var(--Ambar);outline-offset:2px}
-.Tarjeta img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#C9D2CE}
+.Tarjeta img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#26262B}
 .Cuerpo{padding:16px 18px 18px}
 .Coche{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:32px;line-height:1;font-weight:700}
 .Datos{color:var(--Gris);margin-top:6px}
@@ -37,9 +37,9 @@ h2{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:36px;line-
 .Antes{color:var(--Gris);text-decoration:line-through;text-decoration-thickness:2px;font-size:19px}
 .Rebaja{background:var(--Rojo);color:#fff;font-weight:600;font-size:14px;letter-spacing:.04em;padding:3px 9px;border-radius:4px}
 .Financia{margin-top:6px;font-weight:600}
-.Ver{margin-top:14px;display:inline-block;background:var(--Tinta);color:var(--Blanco);padding:9px 16px;border-radius:8px;font-weight:600}
-.Pie{background:var(--Tinta);color:#B7C7C1;padding:24px 0 30px}
-.Pie b{color:var(--Blanco)}
+.Ver{margin-top:14px;display:inline-block;background:var(--Ambar);color:#fff;padding:9px 16px;border-radius:8px;font-weight:600}
+.Pie{background:#0B0B0D;color:#C9C9CE;border-top:1px solid var(--Linea);padding:24px 0 30px}
+.Pie b{color:#fff}
 .Pie a{color:var(--Ambar)}
 </style>
 </head>

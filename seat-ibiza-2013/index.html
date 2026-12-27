@@ -9,24 +9,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--Fondo:#F4F4F5;--Tinta:#111114;--Verde:#D71920;--Ambar:#D71920;--Gris:#5B5B60;--Linea:#DDDDE0;--Blanco:#FFFFFF}
+:root{--Fondo:#111114;--Tinta:#FFFFFF;--Verde:#D71920;--Ambar:#D71920;--Gris:#B9B9BE;--Linea:#2C2C31;--Blanco:#1D1D21}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font:400 17px/1.55 'Barlow',system-ui,sans-serif;color:var(--Tinta);background:var(--Fondo);padding-bottom:84px}
 h1,h2,.Precio{font-family:'Barlow Condensed','Arial Narrow',sans-serif}
 a:focus-visible,button:focus-visible{outline:3px solid var(--Ambar);outline-offset:2px}
 .Contenedor{max-width:880px;margin:0 auto;padding:0 18px}
-.Foto{background:#C9D2CE;position:relative;overflow:hidden}
+.Foto{background:#26262B;position:relative;overflow:hidden}
 .Foto img{width:100%;height:100%;object-fit:cover;display:block}
 .Foto.Sin_Foto::after{content:"Foto pendiente";position:absolute;inset:0;display:grid;place-items:center;color:var(--Gris);font-weight:500}
 .Portada{aspect-ratio:4/3;max-height:70vh;width:100%;cursor:pointer;border:0;padding:0;display:block}
-.Cabecera{background:var(--Tinta);color:var(--Blanco);padding:22px 0 26px}
-.Cabecera h1{font-size:clamp(40px,11vw,68px);line-height:.95;font-weight:700}
-.Cabecera .Version{color:#B7C7C1;margin-top:6px;font-size:18px}
+.Cabecera{background:radial-gradient(120% 170% at 88% 0%,#5A0A0E 0%,#111114 58%);color:#fff;padding:22px 0 26px;border-bottom:3px solid var(--Ambar)}
+.Cabecera h1{font-size:clamp(46px,12vw,76px);line-height:.95;font-weight:700;font-style:italic}
+.Cabecera .Version{color:#C9C9CE;margin-top:6px;font-size:18px}
 .Precio{display:inline-block;margin-top:18px;background:var(--Ambar);color:#fff;font-weight:700;font-size:clamp(38px,10vw,56px);line-height:1;padding:10px 26px 10px 16px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%)}
 .Rebaja{display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
-.Etiqueta_Rebaja{background:#D93025;color:#fff;font-weight:600;font-size:15px;letter-spacing:.04em;padding:4px 10px;border-radius:4px}
-.Precio_Antes{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:30px;color:#B7C7C1;text-decoration-thickness:3px}
+.Etiqueta_Rebaja{background:#D71920;color:#fff;font-weight:600;font-size:15px;letter-spacing:.04em;padding:4px 10px;border-radius:4px}
+.Precio_Antes{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:30px;color:#C9C9CE;text-decoration-thickness:3px}
 .Rebaja + .Precio{margin-top:8px}
 .Seguro{background:var(--Blanco);border:1px solid var(--Linea);border-top:5px solid var(--Ambar);padding:16px}
 .Seguro_Sub{color:var(--Gris);margin-bottom:14px}
@@ -58,8 +58,8 @@ ul.Lista{list-style:none;padding:0;display:grid;gap:8px}
 ul.Lista li{padding-left:28px;position:relative}
 ul.Lista li::before{content:"";position:absolute;left:3px;top:.45em;width:12px;height:7px;border-left:3px solid var(--Verde);border-bottom:3px solid var(--Verde);transform:rotate(-45deg)}
 .Texto{white-space:pre-line;max-width:68ch}
-.Mapa{width:100%;height:280px;border:0;border-radius:6px;margin-top:12px;background:#C9D2CE}
-.Barra{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(16,35,31,.96);z-index:5}
+.Mapa{width:100%;height:280px;border:0;border-radius:6px;margin-top:12px;background:#26262B}
+.Barra{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,11,13,.96);border-top:1px solid var(--Linea);z-index:5}
 .Barra a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:8px;font-weight:600;font-size:18px;text-decoration:none}
 .Llamar{background:var(--Ambar);color:#fff}
 .Whatsapp{background:#25D366;color:#0B2B16}
